@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<title>PAT 光声成像系统</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<div class="logo">PAT</div>
+<nav>
+<a href="#">成像原理</a>
+<a href="#">系统操作</a>
+<a href="#">联系我们</a>
+</nav>
+</header>
+
+
+<section class="intro">
+
+<h1>光声成像原理</h1>
+
+<div class="intro-box">
+
+<div class="intro-img">
+<img src="images/pat_system.png">
+</div>
+
+<div class="intro-text">
+
+<h2>光声成像技术简介</h2>
+
+<p>
+光声成像是一种结合光学与超声的生物医学成像技术。
+</p>
+
+<ul>
+<li>非侵入式成像方式</li>
+<li>高分辨率深层组织成像</li>
+<li>多功能分子成像能力</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="system">
+
+<h1>系统操作指南</h1>
+
+<div class="system-grid">
+
+<div class="params">
+
+<h2>系统参数</h2>
+
+<label>采集状态</label>
+<input value="待机">
+
+<label>激光波长</label>
+<input value="1064 nm">
+
+<label>投影视角</label>
+<input value="360°">
+
+</div>
+
+<div class="video">
+
+<h2>PAT系统运行视频</h2>
+
+<video controls width="100%">
+<source src="video/pat_demo.mp4" type="video/mp4">
+</video>
+
+</div>
+
+</div>
+
+
+<div class="operation">
+
+<h2>系统操作</h2>
+
+<div class="buttons">
+
+<button onclick="alert('开始采集')">光声信号获取</button>
+<button onclick="alert('开始重建')">弦图重建</button>
+<button onclick="alert('数据采集')">弦图数据获取</button>
+<button onclick="alert('图像重建')">图像重建</button>
+
+</div>
+
+</div>
+
+
+<div class="result">
+
+<div class="img-card">
+
+<h3>弦图</h3>
+
+<img src="images/sinogram.png">
+
+</div>
+
+<div class="img-card">
+
+<h3>反投影图像</h3>
+
+<img src="images/reconstruction.png">
+
+</div>
+
+</div>
+
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

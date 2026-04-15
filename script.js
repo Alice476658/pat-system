@@ -1,0 +1,1 @@
+console.log("PAT系统界面加载完成");
